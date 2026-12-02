@@ -29,7 +29,7 @@ Créez-les sur GitHub avec `scripts/create-issues.sh OWNER/REPO`. Commentez un t
    Générer une archive d’exemple dans le test, modifier chaque plage d’octets une fois, vérifier que `verify` échoue et indique où.
 
 9. **Capturer les sous-ressources de la page (CSS, images, srcset) avec les règles d’extraction de liens de VERIGA** — `help wanted`, `area:capture`
-   Étudier l’extracteur de VERIGA (MIT) et porter les règles ; respecter robots.txt par défaut ; limites de débit courtoises.
+   Étudier l’extracteur de VERIGA (Apache-2.0) et porter les règles ; respecter robots.txt par défaut ; limites de débit courtoises.
 
 10. **Capture optionnelle par navigateur via le protocole DevTools pour les pages riches en JavaScript** — `help wanted`, `area:capture`
    Derrière une fonctionnalité cargo ; note de conception d’abord (quel navigateur, comment enregistrer la couche réseau).

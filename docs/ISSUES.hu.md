@@ -29,7 +29,7 @@ Hozd létre őket a GitHubon a `scripts/create-issues.sh OWNER/REPO` paranccsal.
    Generálj a tesztben mintaarchívumot, minden bájttartományt egyszer módosíts, és ellenőrizd, hogy a `verify` megbukik, és megmondja, hol.
 
 9. **Az oldal alerőforrásainak (CSS, képek, srcset) rögzítése a VERIGA hivatkozáskinyerési szabályaival** — `help wanted`, `area:capture`
-   Tanulmányozd a VERIGA kinyerőjét (MIT), és portáld a szabályokat; alapértelmezetten tartsd tiszteletben a robots.txt-t; udvarias sebességkorlátok.
+   Tanulmányozd a VERIGA kinyerőjét (Apache-2.0), és portáld a szabályokat; alapértelmezetten tartsd tiszteletben a robots.txt-t; udvarias sebességkorlátok.
 
 10. **Opcionális böngészős rögzítés a DevTools protokollon át JavaScript-nehéz oldalakhoz** — `help wanted`, `area:capture`
    Cargo feature mögött; először tervezési jegyzet (melyik böngésző, hogyan rögzítsük a hálózati réteget).

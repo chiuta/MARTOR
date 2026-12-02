@@ -5,7 +5,7 @@
 Create them on GitHub with `scripts/create-issues.sh OWNER/REPO`. Comment on an issue to claim it.
 
 1. **Evaluate `warc` vs `warcat` vs own writer; write the decision in `docs/ADR-001.md`** — `help wanted`, `docs`, `area:warc`
-   Compare licences (MIT-compatible only), API, maintenance, gzip per-record support. Prototype one `response` record with each.
+   Compare licences (Apache-2.0-compatible only), API, maintenance, gzip per-record support. Prototype one `response` record with each.
 
 2. **Write WARC 1.1 request + response records for a single HTTPS GET** — `help wanted`, `area:warc`
    Include `WARC-Date`, `WARC-Payload-Digest: sha256:…`, `WARC-Target-URI`. Test by re-reading with an independent reader.
@@ -29,7 +29,7 @@ Create them on GitHub with `scripts/create-issues.sh OWNER/REPO`. Comment on an 
    Generate a sample archive in the test, flip each byte range once, assert `verify` fails and says where.
 
 9. **Capture page sub-resources (CSS, images, srcset) with VERIGA's link extraction rules** — `help wanted`, `area:capture`
-   Study VERIGA's extractor (MIT) and port the rules; respect robots.txt by default; polite rate limits.
+   Study VERIGA's extractor (Apache-2.0) and port the rules; respect robots.txt by default; polite rate limits.
 
 10. **Optional browser capture via the DevTools protocol for JavaScript-heavy pages** — `help wanted`, `area:capture`
    Behind a cargo feature; design note first (which browser, how to record the network layer).

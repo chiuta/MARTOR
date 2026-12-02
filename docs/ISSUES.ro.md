@@ -29,7 +29,7 @@ Creează-le pe GitHub cu `scripts/create-issues.sh OWNER/REPO`. Comentează la u
    Generează o arhivă de probă în test, modifică fiecare interval de octeți o dată, verifică că `verify` eșuează și spune unde.
 
 9. **Capturează subresursele paginii (CSS, imagini, srcset) cu regulile de extragere a legăturilor din VERIGA** — `help wanted`, `area:capture`
-   Studiază extractorul VERIGA (MIT) și portează regulile; respectă implicit robots.txt; limite de rată politicoase.
+   Studiază extractorul VERIGA (Apache-2.0) și portează regulile; respectă implicit robots.txt; limite de rată politicoase.
 
 10. **Captură opțională cu browser prin protocolul DevTools pentru pagini cu mult JavaScript** — `help wanted`, `area:capture`
    În spatele unei funcționalități cargo; întâi o notă de proiectare (ce browser, cum se înregistrează stratul de rețea).

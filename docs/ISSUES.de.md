@@ -29,7 +29,7 @@ Lege sie auf GitHub mit `scripts/create-issues.sh OWNER/REPO` an. Kommentiere ei
    Im Test ein Beispielarchiv erzeugen, jeden Byte-Bereich einmal verändern, prüfen, dass `verify` fehlschlägt und sagt, wo.
 
 9. **Teilressourcen der Seite (CSS, Bilder, srcset) mit den Link-Extraktionsregeln von VERIGA erfassen** — `help wanted`, `area:capture`
-   Den Extraktor von VERIGA (MIT) studieren und die Regeln portieren; robots.txt standardmäßig beachten; höfliche Ratenbegrenzung.
+   Den Extraktor von VERIGA (Apache-2.0) studieren und die Regeln portieren; robots.txt standardmäßig beachten; höfliche Ratenbegrenzung.
 
 10. **Optionale Browser-Erfassung über das DevTools-Protokoll für JavaScript-lastige Seiten** — `help wanted`, `area:capture`
    Hinter einem Cargo-Feature; zuerst eine Designnotiz (welcher Browser, wie die Netzwerkschicht aufgezeichnet wird).
