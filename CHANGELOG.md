@@ -11,6 +11,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · [SemVer](htt
 
 ### Fixed
 - The presentation page (`index.html`) ran without its own script: the page script had changed but its SHA-256 hash in the Content-Security-Policy `<meta>` had not, so browsers refused to run it (no language switch, no theme switch, no task list). The hash matches the script again.
+- `scripts/sync-version.py` writes the version inside that script: it now recomputes the Content-Security-Policy hashes of the page after stamping (and `--check` reports a stale hash), so the next version bump cannot switch the page script off again.
 
 ### Changed
 - CONTRIBUTING, CODE_OF_CONDUCT, SECURITY and CLEANROOM are now complete, single-language documents in all eight languages (they were bilingual English/Romanian).
