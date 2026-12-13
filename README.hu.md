@@ -2,6 +2,8 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
+> **Pre-alfa, nincs megvalósítva.** A fenti cím a *célt* írja le, nem a jelenlegi állapotot. Ma csak a `martor sha256 FÁJL` parancs működik. A rögzítés, WARC/WACZ, aláírás, időbélyeg és a `martor verify` még nem létezik. Ne használja a MARTOR-t bizonyítékként.
+
 Verzió: 0.1.0-alpha.1 · Utolsó frissítés: 2026-11-22
 
 🌐 https://martor.chiuta.ro

@@ -2,6 +2,8 @@
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+> **Pré-alpha, non implémenté.** Le titre ci-dessus décrit l'*objectif*, pas l'état actuel. Aujourd'hui, seule la commande `martor sha256 FICHIER` fonctionne. Capture, WARC/WACZ, signature, horodatage et `martor verify` n'existent pas encore. N'utilisez pas MARTOR comme preuve.
+
 Version : 0.1.0-alpha.1 · Dernière mise à jour : 2026-11-22
 
 🌐 https://martor.chiuta.ro

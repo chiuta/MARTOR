@@ -2,6 +2,8 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+> **Pre-alpha, neimplementat.** Titlul de mai sus descrie *ținta*, nu starea actuală. Astăzi singura comandă funcțională este `martor sha256 FIȘIER`. Captura, WARC/WACZ, semnarea, marcajele de timp și `martor verify` nu există încă. Nu folosiți MARTOR pentru probe.
+
 Versiune: 0.1.0-alpha.1 · Ultima actualizare: 2026-11-22
 
 🌐 https://martor.chiuta.ro

@@ -2,6 +2,8 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
+> **Pre-Alpha, nicht implementiert.** Der Titel oben beschreibt das *Ziel*, nicht den heutigen Stand. Heute funktioniert nur `martor sha256 DATEI`. Erfassung, WARC/WACZ, Signatur, Zeitstempel und `martor verify` gibt es noch nicht. MARTOR nicht als Beweismittel verwenden.
+
 Version: 0.1.0-alpha.1 · Letzte Aktualisierung: 2026-11-14
 
 🌐 https://martor.chiuta.ro
