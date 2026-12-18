@@ -50,5 +50,15 @@ Trade-free: no tracking, no ads. If it is useful, you can support the author: ht
 Verificări rulate local (18 dec. 2026):
 
 - cargo fmt --check, cargo clippy --workspace --all-targets -D warnings și cargo test --workspace: ok (toolchain stable 1.97.0).
-- `cargo audit`: nerulat (nu este instalat în mediul de verificare); dependențele sunt urmărite prin Dependabot.
+- `cargo audit`: rulat la 18 dec. 2026, fără vulnerabilități și fără avertismente (detalii în secțiunea „Audit dependențe” de mai jos); dependențele sunt urmărite în continuare și prin Dependabot.
 - Raportarea vulnerabilităților: vezi [SECURITY.md](SECURITY.md) (alexio@trom.tf).
+
+## Audit dependențe
+
+Rezultatul real al rulării din 18 dec. 2026 (21:51 UTC):
+
+- Comandă: `cargo audit -f Cargo.lock` (toolchain stable 1.97.0), cu cargo-audit 0.23.0.
+- Baza de advisory-uri: [RustSec advisory-db](https://github.com/RustSec/advisory-db), descărcată la rulare: 1662 de advisory-uri, commit `d1dd20e` din 18 dec. 2026 (11:52, +01:00). Niciun advisory ignorat.
+- Rezultat: **0 vulnerabilități, 0 avertismente** (cod de ieșire 0).
+- Ce acoperă: `Cargo.lock` are 2 crate-uri, ambele ale proiectului (`martor-core` și `martor-cli`). MARTOR nu are deocamdată dependențe externe, deci nu a fost nimic de actualizat. Un audit curat înseamnă doar că nicio intrare din baza RustSec nu se aplică la data rulării; nu este o garanție de securitate.
+- Reluare: `cargo audit -f Cargo.lock`, după fiecare schimbare a dependențelor.
