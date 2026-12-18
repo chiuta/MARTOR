@@ -1,8 +1,66 @@
 {
-  "name": "martor",
+  "schema": 1,
   "slug": "martor",
+  "name": "MARTOR — Forensic web capture: WARC/WACZ with hashes, signatures and trusted timestamps, verifiable offline",
   "version": "0.1.0-alpha.1",
   "updated": "2026-11-22",
-  "repository": "https://github.com/chiuta/martor",
-  "url": "https://martor.chiuta.ro/"
+  "description": "MARTOR: forensic web capture in Rust (pre-alpha) — WARC/WACZ with hashes, signatures and trusted timestamps, verifiable offline. Apache-2.0.",
+  "egress": [],
+  "permissions": [
+    "clipboard",
+    "localStorage"
+  ],
+  "storageKeys": [],
+  "sizeBytes": 246874,
+  "sha256": "e56ca2b348393998ca13beba5893acba54de76fa53e3a9cc1e29d709cf379784",
+  "csp": {
+    "present": true,
+    "directives": {
+      "default-src": "'none'",
+      "script-src": "sha256×4",
+      "style-src": "sha256×2",
+      "img-src": "data:",
+      "base-uri": "'none'",
+      "form-action": "'none'",
+      "upgrade-insecure-requests": "''"
+    },
+    "scriptInline": "hash",
+    "connect": "'none'"
+  },
+  "features": {
+    "export": false,
+    "import": false,
+    "i18n": [
+      "ro",
+      "en",
+      "fr",
+      "it",
+      "es",
+      "pt",
+      "hu",
+      "de"
+    ],
+    "pwa": {
+      "manifest": false,
+      "serviceWorker": false
+    },
+    "modules": [
+      "core",
+      "store",
+      "view",
+      "a11y",
+      "share"
+    ]
+  },
+  "kit": {
+    "version": "1.8.3",
+    "modules": [
+      "core",
+      "store",
+      "view",
+      "a11y",
+      "share"
+    ]
+  },
+  "selfSerializing": false
 }
