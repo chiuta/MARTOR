@@ -4,7 +4,7 @@
 
 > **Pre-alpha, neimplementat.** Titlul de mai sus descrie *ținta*, nu starea actuală. Astăzi singura comandă funcțională este `martor sha256 FIȘIER`. Captura, WARC/WACZ, semnarea, marcajele de timp și `martor verify` nu există încă. Nu folosiți MARTOR pentru probe.
 
-Versiune: 0.1.0-alpha.1 · Ultima actualizare: 2026-11-22
+Versiune: 0.1.0-alpha.2 · Ultima actualizare: 2026-12-26
 
 🌐 https://martor.chiuta.ro
 
@@ -28,6 +28,8 @@ Nimic din asta nu este implementat încă: fiecare punct este o sarcină deschis
 cargo test --workspace
 cargo run -p martor-cli -- sha256 Cargo.toml
 ```
+
+`martor check-update` întreabă `api.github.com` dacă există o versiune mai nouă. Rulează doar la cerere, nu descarcă și nu instalează nimic și folosește `curl` din sistem; GitHub vede adresa IP.
 
 ## Contribuie
 

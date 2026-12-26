@@ -4,7 +4,7 @@
 
 > **Pré-alfa, não implementado.** O título acima descreve o *objetivo*, não o estado atual. Hoje o único comando que funciona é `martor sha256 FICHEIRO`. Captura, WARC/WACZ, assinatura, carimbo de tempo e `martor verify` ainda não existem. Não use o MARTOR como prova.
 
-Versão: 0.1.0-alpha.1 · Última atualização: 2026-11-22
+Versão: 0.1.0-alpha.2 · Última atualização: 2026-12-26
 
 🌐 https://martor.chiuta.ro
 

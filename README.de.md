@@ -4,7 +4,7 @@
 
 > **Pre-Alpha, nicht implementiert.** Der Titel oben beschreibt das *Ziel*, nicht den heutigen Stand. Heute funktioniert nur `martor sha256 DATEI`. Erfassung, WARC/WACZ, Signatur, Zeitstempel und `martor verify` gibt es noch nicht. MARTOR nicht als Beweismittel verwenden.
 
-Version: 0.1.0-alpha.1 · Letzte Aktualisierung: 2026-11-14
+Version: 0.1.0-alpha.2 · Letzte Aktualisierung: 2026-12-26
 
 🌐 https://martor.chiuta.ro
 

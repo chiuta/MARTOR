@@ -4,7 +4,7 @@
 
 > **Pre-alpha, not implemented.** The title above describes the *goal*, not the current state. Today the only working command is `martor sha256 FILE`. Capture, WARC/WACZ, signing, timestamps and `martor verify` do not exist yet. Do not use MARTOR for evidence.
 
-Version: 0.1.0-alpha.1 · Last updated: 2026-11-22
+Version: 0.1.0-alpha.2 · Last updated: 2026-12-26
 
 🌐 https://martor.chiuta.ro
 
@@ -28,6 +28,8 @@ None of this is implemented yet: each item is an open task in `docs/issues/`.
 cargo test --workspace
 cargo run -p martor-cli -- sha256 Cargo.toml
 ```
+
+`martor check-update` asks `api.github.com` whether a newer version exists. It runs only when you type it, downloads and installs nothing, and uses the system `curl`; GitHub sees your IP address.
 
 ## Contribute
 

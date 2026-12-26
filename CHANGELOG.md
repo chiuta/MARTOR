@@ -6,7 +6,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · [SemVer](htt
 
 ## [Unreleased]
 
+## [0.1.0-alpha.2] - 2026-12-26
+
 ### Added
+- `martor check-update`: asks GitHub (the releases, or the tags when there is none) whether a newer version exists. Only when you run it, through the system `curl`, after saying that `api.github.com` will see your IP address; nothing is downloaded or installed.
 - Presentation page: canonical address, Open Graph address/site/locale, `twitter:card`, referrer policy, a longer meta description and a `SoftwareApplication` JSON-LD block; `robots.txt` and `sitemap.xml`.
 
 ### Fixed
@@ -16,6 +19,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · [SemVer](htt
 ### Changed
 - CONTRIBUTING, CODE_OF_CONDUCT, SECURITY and CLEANROOM are now complete, single-language documents in all eight languages (they were bilingual English/Romanian).
 - README in English, Romanian, French, Italian, Spanish, Portuguese, German and Hungarian: new “Planned scope” section (derived from `docs/issues/`) and ISO dates.
+
+## [0.1.0-alpha.1] - 2026-11-18
 
 ### Added
 - Workspace skeleton (0.1.0-alpha.1): `martor-core` with a tested starting module, `martor-cli`, CI, contributor documents and the first ten tasks (`docs/issues/`).
