@@ -11,8 +11,8 @@
     "localStorage"
   ],
   "storageKeys": [],
-  "sizeBytes": 278903,
-  "sha256": "e9f36fb5c83e8ad65c56fb970d46fddae636408d6b6511845288729b70cbb7aa",
+  "sizeBytes": 281379,
+  "sha256": "b0e1d949958854495605e4936ce97b02c1261bbce3de5474903ee298a8d35c32",
   "csp": {
     "present": true,
     "directives": {
@@ -54,7 +54,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.3",
+    "version": "1.8.5",
     "modules": [
       "core",
       "store",
@@ -75,7 +75,5 @@
     "date": "2026-12-18",
     "tool": "Lighthouse 12.8.2",
     "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
-  },
-  "repository": null,
-  "url": "https://martor.chiuta.ro/"
+  }
 }
